@@ -1,0 +1,4 @@
+# Try a pin, a constrained range and an unpinned package.
+packaging==24.2
+requests>=2.31,<3
+click
